@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AAC — You Dream It, We Make It</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at center, #0f0f0f 0%, #000000 100%);
+      color: #ffffff;
+      font-family: 'Poppins', sans-serif;
+    }
+    h1 {
+      font-size: 5rem;
+      color: #00d4ff;
+      letter-spacing: 3px;
+      margin: 0;
+    }
+    p {
+      font-size: 1.5rem;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+  <h1>AAC</h1>
+  <p>You dream it, we make it.</p>
+</body>
+</html>
